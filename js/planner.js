@@ -15,13 +15,7 @@
   var currentFilter = "all";
   var nextId = 1;
 
-  // ---- Seed data (used only the very first time, when storage is empty) --
-  var starterTasks = [
-    { title: "Finish Data Structures problem set 4", course: "CSC 305", due: "2026-07-18", priority: "high", done: false },
-    { title: "Read chapters 6–7 for Database Systems", course: "CSC 318", due: "2026-07-15", priority: "medium", done: false },
-    { title: "Submit portfolio project proposal", course: "CSC 412", due: "2026-07-14", priority: "high", done: true },
-    { title: "Review lecture notes on Big-O notation", course: "CSC 305", due: "2026-07-20", priority: "low", done: false }
-  ];
+
 
   // ---- DOM references ------------------------------------------------------
   var form = document.getElementById("task-form");
@@ -48,11 +42,7 @@
         tasks = [];
       }
     }
-    if (!raw || tasks.length === 0) {
-      tasks = starterTasks.map(function (t, index) {
-        return Object.assign({ id: index + 1 }, t);
-      });
-    }
+
     nextId = tasks.reduce(function (max, t) { return Math.max(max, t.id); }, 0) + 1;
   }
 
