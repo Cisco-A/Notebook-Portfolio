@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Academic Planner — Favour Ifeanyichukwu</title>
+<meta name="description" content="An interactive planner for tracking assignments, readings, and deadlines.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">FI</span>
+      <span class="brand-text">Favour Ifeanyichukwu<span>B.Sc. Software Engineering, Class of 2026</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="planner.html">Academic Planner</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding-bottom:2rem;">
+    <div class="container">
+      <span class="eyebrow">Interactive tool</span>
+      <h1>Academic Planner</h1>
+      <p class="lede">Add assignments and readings, tick them off as they're done, and clear out what's no longer needed. Everything you add is saved in this browser, so it's here next time you visit.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="planner-panel">
+
+        <form id="task-form" class="task-form" aria-label="Add a new task">
+          <div class="field">
+            <label for="task-title">Task</label>
+            <input type="text" id="task-title" name="task-title" placeholder="e.g. Finish lab report" required>
+          </div>
+          <div class="field">
+            <label for="task-course">Course</label>
+            <input type="text" id="task-course" name="task-course" placeholder="e.g. CSC 305">
+          </div>
+          <div class="field">
+            <label for="task-due">Due date</label>
+            <input type="date" id="task-due" name="task-due">
+          </div>
+          <div class="field">
+            <label for="task-priority">Priority</label>
+            <select id="task-priority" name="task-priority">
+              <option value="low">Low</option>
+              <option value="medium" selected>Medium</option>
+              <option value="high">High</option>
+            </select>
+          </div>
+          <div class="field" style="grid-column: 1 / -1;">
+            <button type="submit" class="btn btn-primary" style="justify-self:start;">Add task</button>
+          </div>
+        </form>
+
+        <div class="planner-stats">
+          <span><strong id="stat-total">0</strong> total</span>
+          <span><strong id="stat-pending">0</strong> pending</span>
+          <span><strong id="stat-done">0</strong> completed</span>
+        </div>
+
+        <div class="filter-row" role="group" aria-label="Filter tasks">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="pending">Pending</button>
+          <button class="chip" data-filter="done">Completed</button>
+        </div>
+
+        <ul id="task-list" aria-live="polite"></ul>
+        <div id="empty-state" class="empty-state">No tasks here yet — add one above, or clear a filter to see the rest of your list.</div>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <p>&copy; <span id="current-year">2026</span> Favour Ifeanyichukwu. Built with HTML, CSS &amp; JavaScript.</p>
+    <div class="social-row">
+      <a href="contact.html">Contact</a>
+      <a href="https://github.com/Cisco-A" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/favour-cisco/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script src="planner.js"></script>
+</body>
+</html>

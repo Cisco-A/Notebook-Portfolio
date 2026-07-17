@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects — Favour Ifeanyichukwu</title>
+<meta name="description" content="A selection of academic and personal software projects.">
+<link rel="stylesheet" href="style.css">
+<style>
+  .mock-a { background: linear-gradient(135deg,#2f5443,#1f3a2e); }
+  .mock-b { background: linear-gradient(135deg,#c8952f,#a94b3a); }
+  .mock-c { background: linear-gradient(135deg,#3d4a43,#1c2420); }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">FI</span>
+      <span class="brand-text">Favour Ifeanyichukwu<span>B.Sc. Software Engineering, Class of 2026</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="planner.html">Academic Planner</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding-bottom:2rem;">
+    <div class="container">
+      <span class="eyebrow">Selected work</span>
+      <h1>Three things I've built this year.</h1>
+      <p class="lede">A mix of coursework and personal projects — each one solving a small, real problem.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container grid-3">
+
+      <article class="index-card">
+        <div class="skill-mock mock-a">
+          <div class="dots"><span></span><span></span><span></span></div>
+        </div>
+        <span class="card-tag">Web App</span>
+        <h3>Attend — Event Management Platform</h3>
+        <p>A functional event management platform that allows users to create, manage, and attend events seamlessly. Features include user authentication, event creation with detailed information, ticket purchasing, assistive event AI and real-time updates. Built with a focus on user experience and scalability.</p>
+        <p><strong>Stack:</strong> Reactjs, TypeScript, PusherJS, Node.js, GSAP, TailwindCSS</p>
+        <div class="link-row">
+          <a href="https://useattend.com" target="_blank" rel="noopener">Live demo ↗</a>
+        </div>
+      </article>
+
+      <article class="index-card">
+        <div class="skill-mock mock-b">
+          <div class="dots"><span></span><span></span><span></span></div>
+        </div>
+        <span class="card-tag">Web App</span>
+        <h3>Medform - Patient Form Portal</h3>
+        <p>A lightweight, browser-based hospital form platform with a public patient portal and a password-protected admin dashboard. Built with React and powered by persistent local storage</p>
+        <p><strong>Stack:</strong> JavaScript, Reactjs</p>
+        <div class="link-row">
+          <a href="https://github.com/Cisco-A/medform" target="_blank" rel="noopener">Source code ↗</a>
+          <a href="https://medform-one.vercel.app/" target="_blank" rel="noopener">Case study ↗</a>
+        </div>
+      </article>
+
+      <article class="index-card">
+        <div class="skill-mock mock-c">
+          <div class="dots"><span></span><span></span><span></span></div>
+        </div>
+        <span class="card-tag">Portfolio</span>
+        <h3>This Portfolio &amp; Planner</h3>
+        <p>The site you're on right now. A multi-page portfolio with a fully functional academic planner, built from scratch with semantic HTML, CSS Grid/Flexbox, and JavaScript task management.</p>
+        <p><strong>Stack:</strong> HTML, CSS, JavaScript</p>
+        <div class="link-row">
+          <a href="https://github.com/Cisco-A" target="_blank" rel="noopener">Source code ↗</a>
+          <a href="planner.html">Try the planner →</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="tint">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Walkthrough</span>
+        <h2>A quick look at CampusEats</h2>
+        <p>A short screen recording of the queue tracker in use — sample footage embedded for demonstration purposes.</p>
+      </div>
+      <div class="media-frame">
+        <video controls preload="metadata" poster="">
+          <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+          Your browser does not support embedded video. You can <a href="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4">download the clip</a> instead.
+        </video>
+      </div>
+      <p class="media-caption">Placeholder demo clip — swap the &lt;source&gt; in projects.html for your own screen recording before publishing.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <p>&copy; <span id="current-year">2026</span> Favour Ifeanyichukwu. Built with HTML, CSS &amp; JavaScript.</p>
+    <div class="social-row">
+      <a href="contact.html">Contact</a>
+      <a href="https://github.com/Cisco-A" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/favour-cisco/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

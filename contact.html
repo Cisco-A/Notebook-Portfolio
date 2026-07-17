@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Favour Ifeanyichukwu</title>
+<meta name="description" content="Get in touch with Favour Ifeanyichukwu.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">FI</span>
+      <span class="brand-text">Favour Ifeanyichukwu<span>B.Sc. Software Engineering, Class of 2026</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="planner.html">Academic Planner</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding-bottom:2rem;">
+    <div class="container">
+      <span class="eyebrow">Get in touch</span>
+      <h1>Let's talk.</h1>
+      <p class="lede">Whether it's about an internship/job, a study group, or feedback on a project, send a note and I'll get back to you.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container contact-grid">
+
+      <div class="contact-info">
+        <div class="index-card">
+          <span class="card-tag">Email</span>
+          <h3>f.ifeanyichukwu7282@miva.edu.ng</h3>
+          <p>Best for detailed questions, I check this daily.</p>
+        </div>
+        <div class="index-card">
+          <span class="card-tag">Campus</span>
+          <h3>Faculty of Computing, Miva Open University</h3>
+          <p>Open to meeting on campus by appointment.</p>
+        </div>
+        <div class="index-card">
+          <span class="card-tag">Elsewhere</span>
+          <h3>GitHub &amp; LinkedIn</h3>
+          <p>Links are in the footer of every page on this site.</p>
+        </div>
+      </div>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="field">
+          <label for="cf-name">Name</label>
+          <input type="text" id="cf-name" name="name" placeholder="Your full name">
+          <span class="error-msg" id="err-name"></span>
+        </div>
+
+        <div class="field">
+          <label for="cf-email">Email address</label>
+          <input type="text" id="cf-email" name="email" placeholder="you@example.com">
+          <span class="error-msg" id="err-email"></span>
+        </div>
+
+        <div class="field">
+          <label for="cf-phone">Phone number</label>
+          <input type="text" id="cf-phone" name="phone" placeholder="Digits only, e.g. 08012345678">
+          <span class="error-msg" id="err-phone"></span>
+        </div>
+
+        <div class="field">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" rows="5" placeholder="What would you like to say?"></textarea>
+          <span class="error-msg" id="err-message"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Send message</button>
+        <div class="form-status" id="form-status" role="status"></div>
+      </form>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <p>&copy; <span id="current-year">2026</span> Favour Ifeanyichukwu. Built with HTML, CSS &amp; JavaScript.</p>
+    <div class="social-row">
+      <a href="contact.html">Contact</a>
+      <a href="https://github.com/Cisco-A" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/favour-cisco/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script src="contact.js"></script>
+</body>
+</html>
